@@ -12,10 +12,13 @@
     <title>Car Poll{% block title %}{% endblock %}</title>
 </head>
 <body>
+    {% include 'partials/_navbar.html' %}
     <div class="container">
         <div class="row">
             <div class="col-md-6 m-auto">
-                {% block title %}
-    
+                {% block content %}{% endblock %}
+            </div>
+        </div>
+    </div>  
 </body>
 </html>
